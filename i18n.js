@@ -772,7 +772,7 @@ const PROJECTS = {
     privacy: 'https://sites.google.com/view/girih-privacy',
     store: true,
     test: '', // TODO_GIRIH_TEST_URL — closed-test opt-in link, e.g. https://play.google.com/apps/testing/<package>
-    play: 'https://play.google.com/store/apps/details?id=uz.gofa.girihmana'
+    play: 'https://play.google.com/store/apps/details?id=uz.gofa.girih'
   },
   shopbot: {
     name: 'Shop Bot',
